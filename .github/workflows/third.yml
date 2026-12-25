@@ -11,4 +11,10 @@ jobs:
 
       - name: printage
         run: echo "24"
+
+      - name: diskusage
+        run: df -h
+
+      - name: name of the runner
+        run: uname -a
   
