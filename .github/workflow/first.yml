@@ -2,9 +2,11 @@ name: firstone
 
 on:
 workflow_dispatch:
-jobs:
-  run-on: ubuntu-latest
 
-  steps:
-    -name:helloworld
-     run: echo "hello world"
+jobs:
+on-run:
+runs-on: ubuntu-latest
+
+steps:
+  - name: helloworld
+    run: echo "hello world"
