@@ -1,0 +1,14 @@
+name: third model
+
+on: workflow_dispatch
+
+jobs:
+  thirdtry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: printname
+        run: echo "BHARATHI RAJA"
+
+      - name: printage
+        run: echo "24"
+  
