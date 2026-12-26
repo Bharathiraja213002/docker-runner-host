@@ -17,4 +17,7 @@ jobs:
 
       - name: name of the runner
         run: uname -a
+
+      - name: linu do cmd
+        run: ls -lrht
   
